@@ -2,6 +2,22 @@
 
 面向医院患者服务场景，围绕就医咨询、科室导诊、医疗文档检索等，构建融合意图识别、知识增强和患者记忆的多 Agent 协同系统。
 
+主要开发语言：**Python**。
+
+## 技术栈
+
+| 类别 | 技术 |
+| --- | --- |
+| 开发语言 | Python |
+| Agent 编排 | Python 自定义多 Agent 编排 |
+| API 服务 | FastAPI |
+| 模型接入 | Anthropic SDK |
+| 知识检索 | ChromaDB · Embedding · LLM 重排 |
+| 分层记忆 | Redis · ChromaDB |
+| 能力扩展 | 动态 Skills · MCP |
+| 监控与评测 | Prometheus · Monitor · LLM-as-Judge |
+| 部署 | Docker · Docker Compose |
+
 ## 核心能力
 
 - **患者意图识别与智能导诊：** 融合 LLM Few-shot、Embedding 相似度与规则 Pattern，构建细粒度患者需求识别体系，覆盖科室咨询、预约挂号、检查准备、报告查询及出院随访等业务意图，驱动导诊、医疗知识与就医事务 Agent 协同处理。
@@ -14,7 +30,3 @@
 基于原型系统内部评测，意图识别准确率达到 **91.3%**，Macro-F1 达到 **0.89**；RAG 回答准确率达到 **88.7%**，检索召回率达到 **91.2%**，较基础关键词检索提升约 **6 个百分点**。
 
 系统支持患者需求识别、医院知识检索、跨轮信息衔接及多 Agent 协同处理。
-
-## 技术栈
-
-Python · FastAPI · 自定义多 Agent 编排 · LLM / Embedding · Redis · ChromaDB · 动态 Skills · MCP · Prometheus · LLM-as-Judge · Docker
